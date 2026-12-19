@@ -18,7 +18,8 @@ fun HomeScreen(
     totalFavorites: Int,
     onOpenCatalog: () -> Unit,
     onAddBook: () -> Unit,
-    onSeedDemo: () -> Unit
+    onSeedDemo: () -> Unit,
+    onTestNotification: () -> Unit
 ) {
     Column(
         Modifier.fillMaxSize().padding(20.dp),
@@ -33,6 +34,9 @@ fun HomeScreen(
             Button(onClick = onSeedDemo, modifier = Modifier.fillMaxWidth()) {
                 Text("Muat 6 Buku Contoh")
             }
+        }
+        Button(onClick = onTestNotification, modifier = Modifier.fillMaxWidth()) {
+            Text("Uji Notifikasi Lokal")
         }
         Text("Data sekarang disimpan di Room dan tetap ada setelah aplikasi ditutup.")
     }
